@@ -1,0 +1,10 @@
+.DS_Store
+**/.DS_Store
+
+# Windows-only Stockfish binary (not portable, get it from stockfishchess.org
+# or `brew install stockfish` instead)
+14 Chess/stockfish.exe
+
+# build output
+14 Chess/chess
+*.o
